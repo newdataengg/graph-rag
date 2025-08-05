@@ -1,0 +1,43 @@
+# Core dependencies for GitHub Dependency Scanner and Vulnerability Analysis
+neo4j==5.15.0
+PyGithub==2.1.1
+
+# Data processing and parsing
+pyyaml==6.0.1
+toml==0.10.2
+
+# HTTP requests and async support
+aiohttp==3.9.1
+httpx==0.25.2
+
+# AI and LLM integration (for vulnerability system)
+openai>=1.6.1,<2.0.0
+langchain>=0.1.0
+langchain-openai>=0.0.2
+
+# Graph analysis and traversal
+networkx==3.2.1
+matplotlib==3.8.2
+
+# Security and vulnerability scanning
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Testing framework
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Development and utility
+python-dotenv==1.0.0
+click==8.1.7
+rich==13.7.0
+tqdm==4.66.1
+
+# Data validation and serialization
+pydantic==2.5.0
+jsonschema==4.20.0
+
+# Logging and monitoring
+structlog==23.2.0 
